@@ -88,3 +88,4 @@
 - [x] Map links, visit-page embed and JSON-LD hasMap/geo point to the Google Maps pin maps.app.goo.gl/U7V5LLbgLBvVaVt87 (28 Nov 2026)
 - [x] WP staging re-imported: 24x7 hours, Maps pin, geo JSON-LD; theme + plugin synced; converter now handles the visit-page map iframe (28 Nov 2026)
 - [x] Add ChatGPT business-profile-verification meta tag to homepage head (2026-12-18)
+- [x] Remove "Digital X-ray and ultrasound" bullet from services lab list, EN + HI; cytology kept (2026-12-18)
