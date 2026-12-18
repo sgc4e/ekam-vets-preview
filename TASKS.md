@@ -90,3 +90,4 @@
 - [x] Add ChatGPT business-profile-verification meta tag to homepage head (2026-12-18)
 - [x] Remove "Digital X-ray and ultrasound" bullet from services lab list, EN + HI; cytology kept (2026-12-18)
 - [ ] Hostinger SSH drops any transfer over ~1.5 KB (load avg ~41, 18 Dec 2026); deploy.sh rsync fails mid-upload. Find a fix or chunked fallback
+- [x] Remove in-house X-ray and ultrasound claims site-wide (home, services, rates, FAQ, booking form, LLM page, integrated-care now says referral), EN + HI (2026-12-18)
