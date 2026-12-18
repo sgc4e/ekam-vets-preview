@@ -111,6 +111,8 @@ for src in sorted(glob.glob('*.html')) + sorted(glob.glob('hi/*.html')):
         s = re.sub(r'\s*<a class="postcard" href="%s">.*?</a>' % re.escape(h), '', s, flags=re.S)
     if GSC_TOKEN and name == 'index.html' and not hi:
         s = s.replace('<link rel="icon"', '<meta name="google-site-verification" content="%s">\n<link rel="icon"' % GSC_TOKEN, 1)
+    if name == 'index.html' and not hi:  # ChatGPT business profile verification, added 2026-12-18
+        s = s.replace('<link rel="icon"', '<meta name="business-profile-verification" content="mr-Aq5h8D3jLE9ANxnq5reFYwjk3WO01QnC5DkuxRJ8">\n<link rel="icon"', 1)
 
     # robots
     if NOINDEX or name == 'thanks.html':
